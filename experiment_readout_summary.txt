@@ -1,0 +1,5 @@
+=== TASK 9: AUTOMATED EXPERIMENT READOUTS & STATISTICAL AUDIT ===
+
+         Experiment  Control_Size  Treatment_Size  SRM_P_Value   SRM_Status  Control_Conv_Pct  Treatment_Conv_Pct  Relative_Lift_Pct         95pct_CI  P_Value Guardrails_Status                                               Decision
+  EXP_ASSESSMENT_V2          1004             996        0.858       PASSED              9.46               11.55              22.02 [-6.37%, 50.42%]   0.1285            PASSED            NO SHIP: Inconclusive / No significant lift
+EXP_ROUTING_SRM_BUG           643             857        0.000 FAILED (SRM)              9.33                6.88             -26.22  [-55.84%, 3.4%]   0.0827            PASSED REJECT / INVALID: Sample Ratio Mismatch (SRM) detected
